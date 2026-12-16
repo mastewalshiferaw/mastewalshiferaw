@@ -1,60 +1,50 @@
-# Hi there, I'm Mastewal Getu 👋 
+# Mastewal Getu
 
-### Backend Developer | Software Engineering Student | ALX SE Alumnus
-Dedicated to building scalable, high-impact backend systems and pursuing Full-Stack excellence. 
+**Backend Developer** · Software Engineering · ALX Software Engineering Alumnus
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL_HERE](https://www.linkedin.com/in/mastewal-shiferaw-63592b222/))
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mgshiferaw@gmail.com)
+Backend developer focused on scalable service architecture and RESTful API design. Current work centers on API design, authentication flows, and data-driven platforms.
 
----
-
-### 👨‍💻 About Me
-I am a Software Engineering student and a graduate of the **ALX Software Engineering program**, where I specialized in **Backend Web Development**. My journey is driven by a passion for architectural efficiency and solving real-world problems through code.
-
-- 🚀 **Currently Focusing on:** Scalable Backend Architectures & RESTful API Design.
-- 🎓 **Education:** ALX SE Backend Specialization (Graduated).
-- 💡 **Philosophy:** Building tech that prioritizes accessibility, performance, and long-term community value.
-- 🎯 **Goal:** Contributing to large-scale systems at global tech organizations.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mastewal-shiferaw-63592b222/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mgshiferaw@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=mastewalshiferaw&label=Profile+views&color=0e75b6&style=flat-square)
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## Focus Areas
 
-**Languages & Core**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+- RESTful and secure API design
+- Scalable backend architecture
+- Authentication and authorization (OAuth2, JWT)
+- Data-driven dashboards and analytics platforms
+- Open-source projects with local and community impact
 
-**Backend & Databases**  
-![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+## Technical Skills
 
-**Tools & DevOps**  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+**Languages:** Python, C++, JavaScript, HTML, CSS
+**Frameworks & Databases:** Django, MySQL, PostgreSQL
+**Tools:** Git, Docker, Linux
 
----
-
-### 📂 Featured Areas of Interest
-*I am currently building and seeking collaborations in:*
-- **Robust API Development:** Designing secure and scalable RESTful APIs.
-- **Data-Driven Platforms:** Developing dashboards that translate complex data into actionable insights.
-- **Authentication Systems:** Implementing OAuth2, JWT, and secure user management flows.
-- **Community Impact:** Open-source projects that improve local infrastructure or accessibility.
+![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05033?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
-### 📈 GitHub Ecosystem
+## GitHub Activity
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mastewalshiferaw&show_icons=true&theme=radical" alt="Mastewal's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mastewalshiferaw&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mastewalshiferaw&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mastewalshiferaw&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="170" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mastewalshiferaw&theme=default&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-
-
-*Feel free to explore my repositories or reach out for collaborations!*
+Open to collaboration on backend systems and API projects. Feel free to reach out.
